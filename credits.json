@@ -1,0 +1,92 @@
+[
+  {
+    "file": "catherine.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Catherine_II_by_F.Rokotov_%281770s%2C_IRLI%29.jpg",
+    "artist": "Fyodor Rokotov",
+    "license": "PD"
+  },
+  {
+    "file": "diderot.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Van_Loo_-_Denis_Diderot_%281767%29.jpg",
+    "artist": "Louis-Michel van Loo",
+    "license": "PD"
+  },
+  {
+    "file": "pompadour.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Boucher_Marquise_de_Pompadour_1756_detail.jpg",
+    "artist": "François Boucher",
+    "license": "PD"
+  },
+  {
+    "file": "rousseau.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_Jean-Jacques_Rousseau.jpg",
+    "artist": "Allan Ramsay",
+    "license": "PD"
+  },
+  {
+    "file": "louis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Louis-Michel_van_Loo_-_Louis_XV.jpg",
+    "artist": "Louis-Michel van Loo",
+    "license": "PD"
+  },
+  {
+    "file": "maupertuis.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pierre-Louis_Moreau_de_Maupertuis_%28Levrac-Tourni%C3%A8res%29.jpg",
+    "artist": "Robert Tournières",
+    "license": "CC0"
+  },
+  {
+    "file": "algarotti.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Graaf_Francesco_Algarotti_Portret_van_Graaf_Francesco_Algarotti%2C_SK-A-234.jpg",
+    "artist": "Jean-Étienne Liotard",
+    "license": "CC0"
+  },
+  {
+    "file": "voltaire-portrait.png",
+    "source": "voltaire_pilot/static/voltaire-portrait.png",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  },
+  {
+    "file": "henry-of-prussia-portrait.png",
+    "source": "voltaire_pilot/static/henry-of-prussia-portrait.png",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  },
+  {
+    "file": "dalembert-portrait.png",
+    "source": "voltaire_pilot/static/dalembert-portrait.png",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  },
+  {
+    "file": "emilie-du-chatelet-portrait.png",
+    "source": "voltaire_pilot/static/emilie-du-chatelet-portrait.png",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  },
+  {
+    "file": "marquis-dargens-portrait.png",
+    "source": "voltaire_pilot/static/marquis-dargens-portrait.png",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  },
+  {
+    "file": "frederick-portrait.jpg",
+    "source": "voltaire_pilot/static/frederick-portrait.jpg",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  },
+  {
+    "file": "wilhelmina-of-bayreuth-portrait.png",
+    "source": "voltaire_pilot/static/wilhelmina-of-bayreuth-portrait.png",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  },
+  {
+    "file": "henri-de-catt-portrait.png",
+    "source": "voltaire_pilot/static/henri-de-catt-portrait.png",
+    "artist": null,
+    "license": "Inherited local asset; original credit not recorded"
+  }
+]
